@@ -23,6 +23,7 @@ Command: `python3 scheduler.py -l 100,200,300 -p FIFO -c` (same with `-p SJF`)
 | 1 | 200 | 100 | 300 |
 | 2 | 300 | 300 | 600 |
 | **Avg** | | **133.33** | **333.33** |
+
 FIFO and SJF give the same result because the jobs already arrive
 shortest first, so SJF doesn't change the order.
 
