@@ -642,9 +642,9 @@ performance experiments.
 
 ## 15. Group Members and Collaboration
 
-- [Name 1]
-- [Name 2]
-- [Name 3]
+- Maroua Boumkouk
+- Oluchi Okeke
+
 
 Collaborators outside the group: [None / list names]
 
